@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Graduation Cap / Mortarboard top -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M54,26 L78,36 L54,46 L30,36 Z" />
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M42,42 L54,48 L66,42 L66,49 C66,54 42,54 42,49 Z" />
+    <!-- Tassel -->
+    <path
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="1.8"
+        android:pathData="M70,39 L74,48 L74,54" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M72,54 h4 v4 h-4 z" />
+
+    <!-- Open Book of Knowledge -->
+    <!-- Left page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,56 C44,53 34,55 28,58 L28,78 C34,75 44,73 52,76 Z" />
+    <!-- Right page -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M56,56 C64,53 74,55 80,58 L80,78 C74,75 64,73 56,76 Z" />
+    <!-- Book spine center line -->
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="1.5"
+        android:pathData="M54,55 L54,77" />
+
+    <!-- Text line lines on left page -->
+    <path
+        android:strokeColor="#0D9488"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M33,63 h14 M33,68 h14 M33,73 h10" />
+    <!-- Text line lines on right page -->
+    <path
+        android:strokeColor="#0284C7"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M61,63 h14 M61,68 h14 M65,73 h10" />
+
+    <!-- Science Atom Ring Orbit -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M32,45 C28,54 40,68 54,68 C68,68 80,54 76,45 C72,36 60,28 54,32 C48,36 36,36 32,45" />
+
+    <!-- Golden Star of Excellence -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,78 L56,82 L60,82 L57,85 L58,89 L54,86 L50,89 L51,85 L48,82 L52,82 Z" />
+</vector>

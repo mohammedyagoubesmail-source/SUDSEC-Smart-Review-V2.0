@@ -1,0 +1,6 @@
+{
+  "name": "BioMedTechAcademy-SUD",
+  "description": "منصة المراجعة الذكية للشهادة الثانوية السودانية - BioMedTechAcademy-SUD بقيادة د. محمد يعقوب إسماعيل. شروح مفصلة وفق إطار SCQA، بنك أسئلة، محاكاة تفاعلية، وتكرار متباعد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
